@@ -10,12 +10,12 @@ Z  informacijo rešitve  bi  uporabnikom tega procesa prihranil, čas in poenost
 •	Manji riziko izpostavljanju okužbi   
   
 Kar se tiče ponudnikov storitev, bi se njim delo tudi olajšalo in bi potrebovali manj časa za pripravo vseh dokumentov in njihovo hrambo, ker bi bilo  vse v sistemu nebi bilo potrebno optično prebrati dokumente jih dajati v elektronsko obliko saj bi bili že v elektronski obliki. S tem postopkom  bi zmanjšali potreben čas za izpeljavo postopka  kar pa posledico pomeni tudi  cenejše storitve
-# Končni cilji 
+## Končni cilji 
  Delovanje sistema bo potekalo po naslednjih  korakih.  Kot sem že  opisal, Zdravstveni delavec, ki se želi prijaviti na izpit se po s pomočjo digitalnega potrdila prijavil v sistem.  Nato bo moral izbrati v navigacijskem oknu možnost prijavi se na izpit. Odprla se bo podstran na kateri po uporabnik obkljukal kateri datum želi imeti izpit. Na podstrani bo na začetku pisalo ceno izpita in pogoji za udeležbo na izpitu. Po izbranem datumu izvedbe  izpita se bo odprla možnost skeniranja in oddaje prilog, ki jih je potrebno priložiti, da lahko opravljajo izpit. Po oddaji prilog se pojavi okence z močnostjo plačila (plačilo po predračunu in plačilo preko spletne banke. Če uporabnik izbere plačilo po predračunu se mu izpišejo podatki za plačilo, če izbere plačilo s spletno banko  bo preusmerjen  v spletno plačilo (glej sliko). Po končanem uspešnem plačilu se izpiše potrdilo o uspešni prijavi in prikaže se izpolje obrazec za prijavo, ki ga lahko natisnete in hranite kot dokaz o prijavi na izpit. Tukaj  se kot uporabnik ki uporablja storitev zadeva konča. Sedaj pride na vrsto uporabnik, ki dela v računovodstvu zavoda, ki ponuja to storitev. Preveri in ustrezno obkljuka, če je prijavnina na izpit poravnana oziroma zavrže prijavo če ni poravnana. Ko je ta proces končan pride na vrsto naslednji uporabnik (potrjevalec prijav)  ki nudi storitev. Se pravi ponudnik storitve pridobi izpolnjeno vlogo in priloge  jih pregleda in obkljuka, da  je izpitnik opravil oziroma  ne obkljuka , če ni opravil vseh zadev, ki so zahtevane. Ko je zadeva zaključena  sistem samodejno vpise kandidata v podatkovno bazo za določen datum. Ko je  število mest za določen datum  zaseden dosežen se datum samodejno  izbriše iz možnosti za prijavo na ta izpitni rok. 
 
 
 
-# ekipa
+## ekipa
 Matic Macedoni, vodja skupine  
 Metka Horvat, Spletna podpora uporabnikom   
 Leopold Krota , Programer   
